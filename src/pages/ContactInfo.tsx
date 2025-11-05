@@ -1,10 +1,12 @@
 function ContactInfo() {
   return (
-    <div className="max-w-3xl mx-auto p-8">
-      <h1 className="text-4xl font-bold mb-8">Contact Info</h1>
-      <p className="mb-4">I am a passionate professional with expertise in modern web development and a strong focus on creating user-friendly applications.</p>
-      <p className="mb-4">My experience includes working with cutting-edge technologies and frameworks to deliver high-quality solutions.</p>
-      <p className="mb-4">I am committed to continuous learning and staying up-to-date with the latest industry trends and best practices.</p>
+    <div className="p-6 border-2 border-[#3A7CA5] rounded-lg bg-gray-800 bg-opacity-50">
+      <h2 className="text-3xl font-bold text-[#3A7CA5] mb-4">Contact Info</h2>
+      <div className="space-y-4 text-lg text-[#C0C0C0]">
+        <p>You can reach me via email at: <a href="mailto:alon.nisser@gmail.com" className="text-[#D64933] hover:underline">alon.nisser@gmail.com</a></p>
+        <p>Check out my GitHub profile: <a href="https://github.com/alonnisser" target="_blank" rel="noopener noreferrer" className="text-[#D64933] hover:underline">github.com/alonnisser</a></p>
+        <p>Connect with me on LinkedIn: <a href="https://www.linkedin.com/in/alonnisser/" target="_blank" rel="noopener noreferrer" className="text-[#D64933] hover:underline">linkedin.com/in/alonnisser</a></p>
+      </div>
     </div>
   )
 }
