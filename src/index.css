@@ -1,13 +1,13 @@
 @import "tailwindcss";
 
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: 'Courier New', Courier, monospace;
   line-height: 1.6;
   font-weight: 400;
 
   color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  color: #00aaff;
+  background-color: #000022;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -19,4 +19,6 @@ body {
   margin: 0;
   padding: 20px;
   min-height: 100vh;
+  border: 5px solid #00aaff;
+  box-shadow: 0 0 20px #00aaff;
 }
