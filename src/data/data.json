@@ -1,0 +1,103 @@
+{
+  "personal": {
+    "name": "Alon Nisser",
+    "title": "Principal Software Engineer",
+    "company": "Zencity",
+    "location": "Israel",
+    "tagline": "Full-stack developer, data platform engineer, and open-source enthusiast"
+  },
+  "about": {
+    "description": "I am a Principal Software Engineer at Zencity, a full-stack developer, and a data platform engineer with a passion for open-source software and automating processes. I care about software craftsmanship and strive to make a difference through my work. I am an avid open source and free software fan and contributor. I believe in giving back to the community, so I try to contribute to projects I use.",
+    "interests": [
+      "Economics",
+      "Politics",
+      "Society",
+      "History",
+      "Computers",
+      "Books",
+      "Python programming",
+      "Open source software"
+    ]
+  },
+  "experience": {
+    "summary": "I have extensive experience with Python, including backend APIs, scripting, and web development with frameworks like Django, Sanic, and FastAPI. In the Node.js ecosystem, I am proficient in asynchronous development patterns and have worked with Express.js and other web frameworks. My frontend experience includes modern frameworks like Angular.js, React.js, and Vue.js, along with build tools like Webpack and Vite. I also have experience with Scala, primarily in Spark applications.",
+    "technologies": {
+      "backend": [
+        "Python",
+        "Django",
+        "Sanic",
+        "FastAPI",
+        "Node.js",
+        "Express.js",
+        "Scala"
+      ],
+      "frontend": [
+        "React.js",
+        "Angular.js",
+        "Vue.js",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "tools": [
+        "Webpack",
+        "Vite",
+        "Apache Spark",
+        "CI/CD pipelines"
+      ],
+      "specializations": [
+        "Data platforms",
+        "Spark structured streaming",
+        "AI architectures",
+        "Cloud task scheduling",
+        "Process automation"
+      ]
+    }
+  },
+  "writing": {
+    "platform": "Medium",
+    "topics": [
+      "AI architectures and design patterns",
+      "Apache Spark and structured streaming",
+      "CI/CD best practices and workflows",
+      "Cloud task scheduling and automation",
+      "Data engineering and platform development"
+    ],
+    "recentArticles": [
+      {
+        "title": "Why Monolithic AI Architectures Are Slowing You Down",
+        "date": "December 2024",
+        "description": "Insights from working with data-science and Applied-AI teams"
+      },
+      {
+        "title": "Spark Structured Streaming — Checkpointing",
+        "date": "November 2024",
+        "description": "Deep dive into streaming from files and delta tables"
+      },
+      {
+        "title": "It's Friday: CI/CD as an Unfinished Journey",
+        "date": "January 2022",
+        "description": "Reflections on continuous integration and deployment practices"
+      },
+      {
+        "title": "On Schedule: Repetitive Tasks Scheduling in the Cloud",
+        "date": "November 2019",
+        "description": "Best practices for task automation in cloud environments"
+      }
+    ]
+  },
+  "social": {
+    "medium": "https://medium.com/@alonisser",
+    "twitter": "https://twitter.com/alonisser",
+    "github": "https://github.com/alonisser"
+  },
+  "contact": {
+    "availability": "Open to interesting opportunities and collaborations in software engineering, data platforms, and open-source projects.",
+    "preferredTopics": [
+      "Full-stack development",
+      "Data engineering",
+      "Open source contributions",
+      "AI/ML infrastructure",
+      "Cloud architecture"
+    ]
+  }
+}
